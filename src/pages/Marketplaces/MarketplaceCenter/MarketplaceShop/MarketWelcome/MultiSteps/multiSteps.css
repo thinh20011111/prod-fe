@@ -1,0 +1,60 @@
+.wrap {
+  width: 100%;
+  height: 90px;
+  z-index: -2;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.wrap div:first-child {
+  margin-left: -5%;
+}
+.progress {
+  margin: 0;
+  margin-left: 0.5%;
+  height: 90px;
+  width: 36%;
+  position: relative;
+  display: inline-flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  line-height: 30px;
+  transition: all 0.4s ease-in-out;
+  cursor: pointer;
+}
+.progress:before,
+.progress:after {
+  content: '';
+  position: absolute;
+  transition: all 0.4s ease-in-out;
+  /* z-index: -1; */
+}
+.progress:before {
+  height: 50%;
+  width: 96%;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.2);
+  -webkit-transform: skew(45deg);
+  -moz-transform: skew(45deg);
+  transform: skew(45deg);
+}
+.progress:after {
+  height: 50%;
+  width: 96%;
+  top: 50%;
+  left: 0;
+  background: rgba(0, 0, 0, 0.2);
+  -webkit-transform: skew(-45deg);
+  -moz-transform: skew(-45deg);
+  transform: skew(-45deg);
+}
+.progress:hover:before,
+.progress:hover:after {
+  background: #ffa023;
+}
+
+/* .progress:before,
+.progress:after {
+  background: #ffa023d7;
+} */

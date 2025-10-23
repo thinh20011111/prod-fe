@@ -1,0 +1,5 @@
+.mentions--multiLine .mentions__input {
+  outline: 0;
+  overflow: hidden auto !important;
+  /* color: white !important; */
+}

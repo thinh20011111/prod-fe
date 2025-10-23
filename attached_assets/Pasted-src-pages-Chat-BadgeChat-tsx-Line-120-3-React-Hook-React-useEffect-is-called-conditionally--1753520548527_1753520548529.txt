@@ -1,0 +1,17 @@
+src/pages/Chat/BadgeChat.tsx
+  Line 120:3:   React Hook "React.useEffect" is called conditionally. React Hooks must be called in the exact same order in every component render                                                             react-hooks/rules-of-hooks
+  Line 137:20:  React Hook "useSelector" is called conditionally. React Hooks must be called in the exact same order in every component render. Did you accidentally call a React Hook after an early return?  react-hooks/rules-of-hooks
+  Line 139:19:  React Hook "useStyles" is called conditionally. React Hooks must be called in the exact same order in every component render. Did you accidentally call a React Hook after an early return?    react-hooks/rules-of-hooks
+  Line 140:20:  React Hook "useDispatch" is called conditionally. React Hooks must be called in the exact same order in every component render. Did you accidentally call a React Hook after an early return?  react-hooks/rules-of-hooks
+
+Search for the keywords to learn more about each error.
+Line 120:3: React Hook &quot;React.useEffect&quot; is called conditionally. React Hooks must be called in the exact same order in every component render react-hooks/rules-of-hooks
+Line 137:20: React Hook &quot;useSelector&quot; is called conditionally. React Hooks must be called in the exact same order in every component render. Did you accidentally call a React Hook after an early return? react-hooks/rules-of-hooks
+Line 139:19: React Hook &quot;useStyles&quot; is called conditionally. React Hooks must be called in the exact same order in every component render. Did you accidentally call a React Hook after an early return? react-hooks/rules-of-hooks
+Line 140:20: React Hook &quot;useDispatch&quot; is called conditionally. React Hooks must be called in the exact same order in every component render. Did you accidentally call a React Hook after an early return? react-hooks/rules-of-hooks
+
+Search for the keywords to learn more about each error.
+at t.value (https://01babb3e-9c32-466f-acc6-4f7be83d79aa-00-2w7aputr584qw.sisko.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:17465)
+at new t (https://01babb3e-9c32-466f-acc6-4f7be83d79aa-00-2w7aputr584qw.sisko.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:12630)
+at t.value (https://01babb3e-9c32-466f-acc6-4f7be83d79aa-00-2w7aputr584qw.sisko.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:32766)
+at https://01babb3e-9c32-466f-acc6-4f7be83d79aa-00-2w7aputr584qw.sisko.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:34400

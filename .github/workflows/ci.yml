@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - develop
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Deploy in SocialNetworkDevelopment
+        uses: appleboy/ssh-action@master
+        with:
+          host: ${{ secrets.HOST_PROXY }}
+          username: ${{ secrets.USER }}
+          password: ${{ secrets.PASS }}
+          port: ${{ secrets.PORT_PROXY }}
+          script: |
+            ssh ${{ secrets.USER }}@${{ secrets.HOST }} "sh deploy.sh"
+          command_timeout: 20m

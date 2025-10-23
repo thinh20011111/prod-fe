@@ -1,0 +1,1 @@
+export const LOGIN_PAYMENT = 'LOGIN_PAYMENT';
